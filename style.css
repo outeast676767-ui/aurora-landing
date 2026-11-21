@@ -1,0 +1,51 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+html {scroll-behavior: smooth;}
+body {background: #080b10; color: #ffffff; font-family: Arial, sans-serif;}
+.container {width: 90%; max-width: 1200px; margin: 0 auto;}
+
+.header {padding: 25px 0; border-bottom: 1px solid #202630;}
+.header-content {display: flex; justify-content: space-between; align-items: center;}
+.logo {color: white; text-decoration: none; font-size: 24px; font-weight: bold;}
+.logo span {color: #3b82f6;}
+.nav {display: flex; gap: 30px;}
+.nav a {color: #aab2bf; text-decoration: none; transition: 0.3s;}
+.nav a:hover {color: #3b82f6;}
+.header-btn {color: white; text-decoration: none; padding: 12px 22px; border: 1px solid #3b82f6; border-radius: 8px;}
+
+.hero {min-height: 600px; display: flex; align-items: center; background: linear-gradient(90deg, #080b10 20%, rgba(8,11,16, 0.5)), url("images2/sportcar.jpg") center/cover;}
+.hero-content {padding: 100px 0;}
+.subtitle {color: #3b82f6; font-size: 13px; letter-spacing: 3px; margin-bottom: 25px;}
+.hero h1 {font-size: 60px; line-height: 1.15; margin-bottom: 25px;}
+.hero h1 span, .adout h2 span {color: #3b82f6;}
+.hero-text {color: #aab2bf; max-width: 500px; line-height: 1.7; margin-bottom: 35px;}
+.main-btn {display: inline-block; background: #2563eb; color: white; text-decoration: none; padding: 16px 28px; border-radius: 8px; transition: 0.3s; }
+.main-btn:hover {background: #1d4ed8; transform: translateY(-3px);}
+
+.services {padding: 100px 0;}
+.service h2, .contacts h2 {font-size: 42px; margin-bottom: 50px;}
+.services-list {display: flex; gap: 25px;}
+.service-card {flex: 1; background: #111720; padding: 35px; border: 1px solid #202a38; border-radius: 15px; transition: 0.3s;}
+.service-card:hover {transform: translateY(-8px); border-color: #3b82f6;}
+.service-card h3 {margin-bottom: 15px; font-size: 22px;}
+.service-card p {color: #9ca3af; line-height: 1.7;}
+
+.about {padding: 100px 0; background: #111720;}
+.about h2 {font-size: 45px; line-height: 1.3;}
+.about-content > p {max-width: 500px; color: #aab2bf; line-height: 1.8;}
+
+.contacts {padding: 120px 0; text-align: center;}
+.contacts h2 {line-height: 1.3;}
+
+.footer {padding: 30px 0; border-top: 1px solid #202630; color: #77808f;}
+.footer .container {display: flex; justify-items: space-between; gap: 10px;}
+
+@media (max-width: 768px) {.header-content {flex-wrap: wrap; gap: 20px;} .nav {gap: 15px; flex-wrap: wrap;} .hero {min-height: 500px;} .hero h1 {font-size: 38px;} .service-list {flex-direction: column;} .about-content {flex-direction: column; align-items: flex-start;} .about h2, .services h2, .contacts h2 {font-size: 32px;} .footer .container {flex-direction: column; gap: 10px;} }
+
+.modal {display: none; position: fixed; inset: 0; background: rgba (0, 0, 0, 0.8); z-index: 1000; justify-content: center; align-items: center; padding: 20px;}
+.modal-content {position: relative; background: #111720; border: 1px solid #3b82f6; border-radius: 15px; padding: 40px; width: 100%; max-width: 450px;}
+.modal-content h2 {margin-bottom: 15px;}
+.modal-content p {color: #aab2bf; margin-bottom: 25px;}
+.close-mobal {position: absolute; top: 12px; right: 18px; background: none; border: none; color: white; font-size: 30px; cursor: pointer;}
+#bookingForm {display: flex; flex-direction: column; gap: 15px;}
+#bookingForm input, #bookingForm select {padding: 14px; border: 1px solid #303b4a; border-radius: 8px; background: #080b10; color: white; font-size: 15px;}
+#bookingForm .main-btn {border: none; cursor: pointer;}

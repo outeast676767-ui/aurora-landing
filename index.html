@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>AURORA DETAIL - Автодетейлинг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header-content">
+        <a href="#" class="logo">AURORA<span>DETAIL</span></a>
+        <nav class="nav">
+            <a href="#services">Услуги</a>
+            <a href="about">О нас</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a href="#contacts" class="header-btn">Записаться</a>
+    </div>
+</header>
+<section class="hero">
+    <div class="container hero-content">
+        <p class="subtitle">ПРЕМИАЛЬНЫЙ АВТОДЕТЕЙЛИНГ</p>
+        <h1>Блеск, который<br><span>невозможно забыть</span></h1>
+        <p class="hero-text">Профессиональный уход за автомобилем. Идеальный внешний вид и защита вашего авто.</p>
+        <a href="#services" class="main-btn">Наши услуги</a>
+    </div>
+</section>
+<section class="services" id="services">
+    <div class="container">
+        <p class="subtitle">ЧТО МЫ ДЕЛАЕМ</p>
+        <h2>Наши услуги</h2>
+        <div class="services-list">
+            <div class="services-card">
+                <div class="services-icon"> </div>
+                <h3>Полировка кузова</h3>
+                <p>Возвращаем лакокрасочному покрытию блеск и глубину цвета.</p>
+            </div>
+            <div class="services-card">
+                <div class="services-icon"> </div>
+                <h3>Защитное покрытие</h3>
+                <p>Защита кузова от внешних воздействий и сохранение блеска.</p>
+            </div>
+            <div class="services-card">
+                <div class="services-icon"> </div>
+                <h3>Химчистка салона</h3>
+                <p>Глубокая очистка салона и восстановление свежести интерьера.</p>    
+            </div>
+        </div>
+    </div>
+</section>
+<section class="about" id="about">
+    <div class="container about-content">
+        <div>
+            <p class="subtitle">AURORA DETAIL</p>
+            <h2>Ваш автомобиль.<br><span>Наше внимание.</span></h2>
+        </div>
+        <p>Мы уделяем внимание каждой детали. Наша цель - подчеркнуть красоту автомобиля и обеспечить качественный уход за ним.</p>
+    </div>
+</section>
+<section class="contacts" id="contacts">
+    <div class="container">
+        <p class="subtitle">СВЯЖИТЕСЬ С НАМИ</p>
+        <h2>Готовы преобразить<br>свой автомобиль?</h2>
+        <a href="mailto:example@mail.ru" class="main-btn">Оставить заявку -</a>
+    </div>
+</section>
+<footer class="footer">
+    <div class="container">
+        <p>AURORA DETAIL 2026</p>
+        <p>Концепт сайта для портфолио</p>
+    </div>
+</footer>
+<div class="modal" id="bookingModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">&times</button>
+        <h2>Запись на детейлинг</h2>
+        <p>Оставьте заявку, и мы свяжемся с вами.</p>
+        <form id="bookingForm">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Ваш телефон" required>
+            <select required>
+                <option value="">Выберите услугу</option>
+                <option>Полировка кузова</option>
+                <option>Защитное покрытие</option>
+                <option>Химчистка салона</option>
+            </select>
+            <button type="submit" class="main-btn">
+                Отправить заявку
+            </button>
+        </form>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
