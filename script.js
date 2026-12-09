@@ -7,3 +7,20 @@ modal.addEventListener("click", (event) => { if (event.target === modal){modal.s
 const bookingForm = document.getElementById("bookingForm");
 bookingForm.addEventListener("submit", (event) => {event.preventDefault(); alert("Спасибо! Ваша заявка принята (демо)."); bookingForm.reset(); modal.style.display = "none";})
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") {modal.style.display = "none";}});
+
+const revealElements = 
+document.querySelectorAll("section:not(.hero");
+const revealObserver = new
+IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+        }
+    });
+}, {
+    threshold: 0.15
+});
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
+    revealObserver.observe(element);
+})
